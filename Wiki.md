@@ -9,7 +9,7 @@ Welcome to the datingapp-bloktech wiki!
 `211, Tech 1`
 
 ## About this wiki
-`Hier zal u een overzicht vinden van mijn werk`
+`Hier zal u een overzicht vinden van mijn werk.`
 
 
 
