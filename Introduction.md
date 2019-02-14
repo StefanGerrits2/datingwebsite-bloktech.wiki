@@ -1,6 +1,4 @@
-Welcome to the datingapp-bloktech wiki!
-
-# My Introduction
+Welcome to the datingwebsite-bloktech wiki!
 
 ## Name
 `Stefan Gerrits`
@@ -9,7 +7,7 @@ Welcome to the datingapp-bloktech wiki!
 `211, Tech 1`
 
 ## About this wiki
-`Hier zal u een overzicht vinden van mijn werk.`
+`You can find my progess about this dating site here!.`
 
 
 
