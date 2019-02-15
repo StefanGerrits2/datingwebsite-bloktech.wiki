@@ -2,11 +2,12 @@ Welcome to the datingapp-bloktech wiki!
 
 # Research
 
-## Lexa
+## Happn
 
-Op de Homepage meteen een call to action waarbij je kan kiezen wat je zoekt. Het menu staat bovenaan. Als je naar beneden scrolt staat er stap voor stap wat je kan doen. Veel informatie op de Homepage.
+Op de Homepage meteen een call to action met een grote knop. Het hamburger menu staat linksboven. Als je naar beneden scrolt staat er stap voor stap wat je kan doen. Veel informatie op de Homepage.
 
 ### Define user intentions
+* Mensen vinden die langs je hebben gelopen.
 * Een partner vinden
 * Mensen leren kennen
 * Met mensen willen praten
@@ -22,13 +23,19 @@ Op de Homepage meteen een call to action waarbij je kan kiezen wat je zoekt. Het
 ### Define user actions
 * Registreren
 * Inloggen als je een account heb
-* Berichten sturen (je heb member hiervoor nodig)
-* Je heb voor erg veel functies member nodig.
-* 
+* Berichten sturen 
+* Foto's sturen
+* Reporten en blocken van mensen
+* Cross button om bepaalde mensen niet meer op je timeline te zien
 
 ### Define playful user interactions
+* Liken (dit zal geheim zijn totdat de andere persoon ook liked)
+* Poking, een notificatie sturen zodat de persoon jou opmerkt 
+* Favorieten
 
 ### Create user journeys for users who are
+
+
 
 ### Branding Style Guide / Moodboard
 
