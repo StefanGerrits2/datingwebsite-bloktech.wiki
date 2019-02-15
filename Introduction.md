@@ -7,7 +7,7 @@ Welcome to the datingwebsite-bloktech wiki!
 `211, Tech 1`
 
 ## About this wiki
-`You can find my progess about this dating site here!.`
+`You can find my progess about this dating site here!`
 
 
 
