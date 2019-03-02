@@ -4,7 +4,7 @@
 
 Black and white for fonts
 
-## Font
+## Fonts
 
 ### Headings
 
