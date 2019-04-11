@@ -1,1 +1,3 @@
-Welcome to the datingwebsite-bloktech wiki!
+Welcome to my datingwebsite-bloktech wiki!
+
+This wiki is mostly written in Dutch.
