@@ -1,1 +1,1 @@
-_Wiki made by Stefan Gerrits_
+Wiki made by [MIT](https://github.com/StefanGerrits2/datingwebsite-bloktech/blob/master/LICENSE.txt) © Stefan Gerrits
